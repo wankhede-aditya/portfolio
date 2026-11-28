@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Developer portfolio showcasing projects, skills and experience.">
+
+    <title>Developer Portfolio | Home</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background-glow"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-bracket">&lt;</span>
+            DEV
+            <span class="logo-bracket">/&gt;</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="navLinks">
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="contact-nav">Let's Talk <span>↗</span></a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+
+            <div class="hero-content reveal">
+
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    Available for opportunities
+                </div>
+
+                <p class="eyebrow">
+                HELLO, I'M A <span id="typingText">DEVELOPER</span><span class="typing-cursor">|</span>
+                </p>
+                <h1>
+                    Building digital
+                    <span class="gradient-text">experiences</span>
+                    that matter.
+                </h1>
+
+                <p class="hero-description">
+                    I'm <strong>Your Name</strong>, a developer passionate
+                    about building clean, functional and user-friendly
+                    digital experiences.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Work <span>↗</span>
+                    </a>
+
+                    <a href="#contact" class="btn btn-secondary">
+                        Get In Touch
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="mailto:hello@example.com">Email ↗</a>
+                </div>
+
+            </div>
+
+            <div class="hero-visual reveal">
+
+                <div class="visual-card">
+
+                    <div class="visual-top">
+                        <div class="window-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <span class="file-name">developer.js</span>
+                    </div>
+
+                    <div class="code-content">
+                        <p><span class="code-purple">const</span> developer = {</p>
+                        <p class="indent">
+                            name: <span class="code-green">'Your Name'</span>,
+                        </p>
+                        <p class="indent">
+                            role: <span class="code-green">'Developer'</span>,
+                        </p>
+                        <p class="indent">
+                            passion: <span class="code-green">'Building things'</span>,
+                        </p>
+                        <p class="indent">
+                            creative: <span class="code-orange">true</span>,
+                        </p>
+                        <p class="indent">
+                            learning: <span class="code-orange">true</span>
+                        </p>
+                        <p>};</p>
+                        <br>
+                        <p><span class="code-purple">function</span> <span class="code-blue">create</span>() {</p>
+                        <p class="indent">return <span class="code-green">'Something awesome'</span>;</p>
+                        <p>}</p>
+                    </div>
+
+                    <div class="visual-footer">
+                        <span class="status-dot"></span>
+                        Always building something
+                    </div>
+
+                </div>
+
+                <div class="floating-tag tag-one">✦ Creative Thinking</div>
+                <div class="floating-tag tag-two">⌘ Clean Code</div>
+
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span></span> Scroll to explore
+            </a>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">01 / ABOUT ME</p>
+                <h2>A little about <span class="gradient-text">myself.</span></h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-text reveal">
+                    <p class="about-intro">
+                        I believe great software is built at the
+                        intersection of creativity and technology.
+                    </p>
+
+                    <p>
+                        I'm a passionate developer who enjoys solving
+                        problems, exploring new technologies and
+                        transforming ideas into real-world applications.
+                    </p>
+
+                    <p>
+                        My focus is on writing clean code, creating
+                        meaningful experiences and continuously
+                        improving my skills.
+                    </p>
+
+                    <a href="#contact" class="text-link">
+                        Let's work together <span>↗</span>
+                    </a>
+                </div>
+
+                <div class="about-details reveal">
+
+                    <div class="detail-card">
+                        <span class="detail-icon">⌘</span>
+                        <div>
+                            <h3>Problem Solver</h3>
+                            <p>Turning complex problems into simple solutions.</p>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <span class="detail-icon">✦</span>
+                        <div>
+                            <h3>Creative Thinker</h3>
+                            <p>Combining functionality with thoughtful design.</p>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <span class="detail-icon">↗</span>
+                        <div>
+                            <h3>Always Learning</h3>
+                            <p>Growing through experimentation and building.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Skills Section -->
+        <section class="section skills-section" id="skills">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">02 / MY TOOLKIT</p>
+                <h2>Technologies I <span class="gradient-text">work with.</span></h2>
+                <p class="section-description">
+                    A collection of technologies and tools I use to bring ideas to life.
+                </p>
+            </div>
+
+            <div class="skills-grid reveal">
+
+                <div class="skill-card">
+                    <span class="skill-symbol">HTML</span>
+                    <h3>HTML5</h3>
+                    <p>Structure & Semantics</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-symbol">CSS</span>
+                    <h3>CSS3</h3>
+                    <p>Styling & Layouts</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-symbol">JS</span>
+                    <h3>JavaScript</h3>
+                    <p>Logic & Interactivity</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-symbol">RE</span>
+                    <h3>React</h3>
+                    <p>Frontend Development</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-symbol">GH</span>
+                    <h3>Git & GitHub</h3>
+                    <p>Version Control</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-symbol">DB</span>
+                    <h3>Databases</h3>
+                    <p>Data Management</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects Section -->
+        <section class="section projects-section" id="projects">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">03 / SELECTED WORK</p>
+                <h2>Things I've <span class="gradient-text">built.</span></h2>
+                <p class="section-description">
+                    Some projects that showcase my ideas, creativity and technical skills.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card reveal">
+
+                    <div class="project-image project-one">
+                        <div class="project-preview">
+                            <span class="preview-icon">▣</span>
+                            <h3>Family Vault</h3>
+                            <p>Your personal digital space.</p>
+                        </div>
+                        <span class="project-number">01</span>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-category">WEB APPLICATION</div>
+                        <h3>Your Project Name</h3>
+                        <p>
+                           your detailed information about the projects you've built, including the problem it solves, the technologies used, and any notable features or achievements.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>JavaScript</span>
+                            <span>API</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            <a href="#" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <article class="project-card reveal">
+
+                    <div class="project-image project-two">
+                        <div class="project-preview">
+                            <span class="preview-icon">⌘</span>
+                            <h3>Project Two</h3>
+                            <p>Ideas into reality.</p>
+                        </div>
+                        <span class="project-number">02</span>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-category">WEB DEVELOPMENT</div>
+                        <h3>Project Two</h3>
+                        <p>
+                            Replace this description with details about
+                            another application or website you've built.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            <a href="#" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                        </div>
+                    </div>
+
+                </article>
+
+
+                <article class="project-card reveal">
+
+                    <div class="project-image project-three">
+                        <div class="project-preview">
+                            <span class="preview-icon">✦</span>
+                            <h3>Project Three</h3>
+                            <p>Built with purpose.</p>
+                        </div>
+                        <span class="project-number">03</span>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-category">PERSONAL PROJECT</div>
+                        <h3>Project Three</h3>
+                        <p>
+                            Showcase another interesting project,
+                            including the problem it solves and its features.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>Technology</span>
+                            <span>Design</span>
+                            <span>Development</span>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            <a href="#" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                        </div>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+
+            <div class="contact-card reveal">
+
+                <p class="eyebrow">04 / GET IN TOUCH</p>
+
+                <h2>
+                    Have an idea?
+                    <span class="gradient-text">Let's build it.</span>
+                </h2>
+
+                <p>
+                    I'm always interested in discussing new projects,
+                    creative ideas and opportunities.
+                </p>
+
+                <a href="mailto:hello@example.com" class="btn btn-primary">
+                    Say Hello <span>↗</span>
+                </a>
+
+                <div class="contact-email">
+                    hello@example.com
+                    <button id="copyEmail" aria-label="Copy email address">Copy</button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            <span class="logo-bracket">&lt;</span>
+            DEV
+            <span class="logo-bracket">/&gt;</span>
+        </a>
+
+        <p>Designed & built with curiosity. © <span id="year"></span></p>
+
+        <a href="#home" class="back-top">Back to top ↑</a>
+
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
